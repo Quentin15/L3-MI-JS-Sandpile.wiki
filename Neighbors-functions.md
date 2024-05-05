@@ -25,6 +25,6 @@ We give three different functions for neighborhood:
 > * nbS = number of shared edge parts.
 
 - **Sending through each edge**: `limit = n`, two tiles are neighbors if they share at least one same edge, one grain will be sent through each edge.
-- **Sending to adjacent neighbors**: `limit = nA + nE`, two tiles are neighbors if they share at least a part of one edge, one grain will be sent to each adjacent tile and to each edge in the void.
+- **Sending to adjacent neighbors**: `limit = nA + nE`, two tiles are neighbors if they share at least a part of one edge, one grain will be sent to each adjacent tile and through each edge in the void.
 - **Sending through each shared edge part**: `limit = nS + nE`, two tiles are neighbors if they share at least a part of one edge, one grain will be sent through each shared edge part (one to each edge in the void and `nS` to each adjacent tile that shares `nS` edge parts).
 
